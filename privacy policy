@@ -1,0 +1,28 @@
+Kebijakan Privasi (Privacy Policy) - SIMA Helper / SIMA Bisma Map
+
+Terakhir diperbarui: 19 April 2026
+
+Ekstensi SIMA Helper / SIMA Bisma Map ("Ekstensi") berkomitmen untuk melindungi privasi pengguna. Kebijakan ini menjelaskan bagaimana kami menangani data Anda saat Anda menggunakan Ekstensi ini.
+
+1. Pengumpulan dan Penggunaan Data
+Ekstensi ini tidak mengumpulkan, menyimpan, atau mengirimkan data pribadi Anda ke server pihak ketiga mana pun untuk tujuan pelacakan, periklanan, atau penjualan data. Semua proses operasional utama dilakukan secara lokal di perangkat Anda.
+
+Untuk dapat berfungsi dengan baik, Ekstensi ini memerlukan beberapa izin (permissions) pada browser Anda dengan rincian penggunaan sebagai berikut:
+
+    Storage (storage): Digunakan semata-mata untuk menyimpan pengaturan preferensi ekstensi dan menyimpan sementara data formulir (copy-paste payload) secara lokal (di dalam localStorage browser Anda). Data ini tidak dikirim ke server kami.
+
+    Tabs (tabs): Digunakan untuk membaca status tab aktif agar ekstensi dapat menjalankan script pengisian otomatis (autofill) dan interceptor hanya pada situs web target yang diizinkan (sima-ng.bpkp.go.id).
+
+    Clipboard (clipboardWrite): Digunakan untuk menyalin teks (seperti hasil generate JSON atau data formulir) langsung ke clipboard perangkat Anda untuk mempermudah proses pemindahan data.
+
+2. Layanan Pihak Ketiga
+Ekstensi ini memiliki fitur yang terintegrasi dengan Google Generative AI API (generativelanguage.googleapis.com). Jika Anda menggunakan fitur Generate AI di dalam ekstensi, prompt atau teks yang Anda proses akan dikirimkan ke API tersebut sesuai dengan instruksi yang Anda berikan. Kami tidak mengontrol bagaimana Google memproses data tersebut; silakan merujuk pada Kebijakan Privasi Google untuk informasi lebih lanjut mengenai layanan API mereka.
+
+3. Keamanan Data
+Data yang disimpan oleh ekstensi sepenuhnya berada di perangkat lokal Anda. Kami tidak memiliki akses jarak jauh ke data tersebut. Jika Anda menghapus ekstensi dari browser Anda, seluruh pengaturan dan data lokal yang tersimpan oleh ekstensi akan ikut terhapus.
+
+4. Perubahan pada Kebijakan Privasi
+Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Jika ada perubahan signifikan terkait bagaimana kami menangani izin dan data pengguna, pembaruan akan disertakan pada halaman ini atau melalui catatan rilis (release notes) versi ekstensi terbaru.
+
+5. Kontak
+Jika Anda memiliki pertanyaan atau kekhawatiran mengenai Kebijakan Privasi ini, silakan hubungi pengembang melalui [arief@darma.one].
